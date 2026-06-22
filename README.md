@@ -1,4 +1,4 @@
-# 🧬 DNA Sequence Analyzer
+# 🧬DNA Sequence Analyzer
 
 A lightweight Python script for analyzing DNA sequences — calculate GC content, count nucleotide bases, convert DNA to RNA, and generate the reverse complement, all from a single input string.
 
@@ -8,11 +8,11 @@ A lightweight Python script for analyzing DNA sequences — calculate GC content
 
 ---
 
-## 📖 Overview
+## 📖Overview
 
 This tool takes a raw DNA sequence as input and performs core bioinformatics operations commonly used when working with genetic data — useful for students, hobbyists, or anyone exploring computational biology basics.
 
-## ✨ Features
+## ✨Features
 
 - ✅ **Sequence validation** — checks that the input contains only valid nucleotide bases (`A`, `T`, `G`, `C`)
 - 📊 **GC content calculation** — computes the percentage of G and C bases in the sequence
@@ -20,12 +20,12 @@ This tool takes a raw DNA sequence as input and performs core bioinformatics ope
 - 🔄 **DNA → RNA conversion** — transcribes the DNA sequence into its RNA equivalent
 - 🧩 **Reverse complement** — generates the reverse complement strand
 
-## 🛠️ Requirements
+## 🛠️Requirements
 
 - Python 3.7 or higher
 - No external dependencies — uses only the Python standard library
 
-## 🚀 Getting Started
+## 🚀Getting Started
 
 ### Installation
 
@@ -60,7 +60,7 @@ Reverse Complement  : CGTTACGCAT
 
 > Output format may vary slightly depending on the script version — run it locally to see exact results.
 
-## 📁 Project Structure
+## 📁Project Structure
 
 ```
 dna_analyzer.py/
@@ -68,7 +68,7 @@ dna_analyzer.py/
 └── README.md          # Project documentation
 ```
 
-## 🗺️ Roadmap
+## 🗺️Roadmap
 
 - [ ] Accept input from FASTA files
 - [ ] Add command-line arguments (argparse) instead of interactive prompts
@@ -76,7 +76,7 @@ dna_analyzer.py/
 - [ ] Add unit tests
 - [ ] Support batch processing of multiple sequences
 
-## 🤝 Contributing
+## 🤝Contributing
 
 Contributions are welcome! If you'd like to improve this project:
 
@@ -86,15 +86,15 @@ Contributions are welcome! If you'd like to improve this project:
 4. Push to the branch (`git push origin feature/your-feature`)
 5. Open a Pull Request
 
-## 📄 License
+## 📄License
 
 This project is open source. Consider adding a [LICENSE](LICENSE) 
 
-## 👤 Author
+## 👤Author
 
 **Akashraju245**
 GitHub: [@Akashraju245](https://github.com/Akashraju245)
 
 ---
 
-⭐ If you found this project useful, consider giving it a star on GitHub!
+⭐If you found this project useful, consider giving it a star on GitHub!
